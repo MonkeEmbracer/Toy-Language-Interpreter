@@ -1,0 +1,164 @@
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+(bool a; (int v; (a = true; (if (a) then (v = 2) else (v = 3); print(v)))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+bool a
+(int v; (a = true; (if (a) then (v = 2) else (v = 3); print(v))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+(int v; (a = true; (if (a) then (v = 2) else (v = 3); print(v))))
+
+|--- SYM TABLE ---|
+a -> false
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+int v
+(a = true; (if (a) then (v = 2) else (v = 3); print(v)))
+
+|--- SYM TABLE ---|
+a -> false
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+(a = true; (if (a) then (v = 2) else (v = 3); print(v)))
+
+|--- SYM TABLE ---|
+a -> false
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+a = true
+(if (a) then (v = 2) else (v = 3); print(v))
+
+|--- SYM TABLE ---|
+a -> false
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+(if (a) then (v = 2) else (v = 3); print(v))
+
+|--- SYM TABLE ---|
+a -> true
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+if (a) then (v = 2) else (v = 3)
+print(v)
+
+|--- SYM TABLE ---|
+a -> true
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+v = 2
+print(v)
+
+|--- SYM TABLE ---|
+a -> true
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+print(v)
+
+|--- SYM TABLE ---|
+a -> true
+v -> 2
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #6 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+a -> true
+v -> 2
+
+|--- OUT ---|
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+

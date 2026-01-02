@@ -1,0 +1,84 @@
+///*** PROGRAM #2 ***///
+|--- EXE STACK ---|
+(int v; (v = 2; print(v)))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #2 ***///
+|--- EXE STACK ---|
+int v
+(v = 2; print(v))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #2 ***///
+|--- EXE STACK ---|
+(v = 2; print(v))
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #2 ***///
+|--- EXE STACK ---|
+v = 2
+print(v)
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #2 ***///
+|--- EXE STACK ---|
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #2 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+

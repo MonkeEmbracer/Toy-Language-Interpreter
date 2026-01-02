@@ -1,0 +1,326 @@
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+(int a; (int b; (a = 5; (b = 7; if (a > b) then (print(a)) else (print(b))))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+int a
+(int b; (a = 5; (b = 7; if (a > b) then (print(a)) else (print(b)))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+(int b; (a = 5; (b = 7; if (a > b) then (print(a)) else (print(b)))))
+
+|--- SYM TABLE ---|
+a -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+int b
+(a = 5; (b = 7; if (a > b) then (print(a)) else (print(b))))
+
+|--- SYM TABLE ---|
+a -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+(a = 5; (b = 7; if (a > b) then (print(a)) else (print(b))))
+
+|--- SYM TABLE ---|
+a -> 0
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+a = 5
+(b = 7; if (a > b) then (print(a)) else (print(b)))
+
+|--- SYM TABLE ---|
+a -> 0
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+(b = 7; if (a > b) then (print(a)) else (print(b)))
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+b = 7
+if (a > b) then (print(a)) else (print(b))
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+if (a > b) then (print(a)) else (print(b))
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 7
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+print(b)
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 7
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 7
+
+|--- OUT ---|
+7
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+(int a; (int b; (a = 5; (b = 7; if (a > b) then (print(a)) else (print(b))))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+int a
+(int b; (a = 5; (b = 7; if (a > b) then (print(a)) else (print(b)))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+(int b; (a = 5; (b = 7; if (a > b) then (print(a)) else (print(b)))))
+
+|--- SYM TABLE ---|
+a -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+int b
+(a = 5; (b = 7; if (a > b) then (print(a)) else (print(b))))
+
+|--- SYM TABLE ---|
+a -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+(a = 5; (b = 7; if (a > b) then (print(a)) else (print(b))))
+
+|--- SYM TABLE ---|
+a -> 0
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+a = 5
+(b = 7; if (a > b) then (print(a)) else (print(b)))
+
+|--- SYM TABLE ---|
+a -> 0
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+(b = 7; if (a > b) then (print(a)) else (print(b)))
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+b = 7
+if (a > b) then (print(a)) else (print(b))
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+if (a > b) then (print(a)) else (print(b))
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 7
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+print(b)
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 7
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #10 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+a -> 5
+b -> 7
+
+|--- OUT ---|
+7
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+

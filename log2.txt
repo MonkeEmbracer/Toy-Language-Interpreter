@@ -1,0 +1,148 @@
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+(int a; (int b; (a = 2 + 3 * 5; (b = a + 1; print(b)))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+int a
+(int b; (a = 2 + 3 * 5; (b = a + 1; print(b))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+(int b; (a = 2 + 3 * 5; (b = a + 1; print(b))))
+
+|--- SYM TABLE ---|
+a -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+int b
+(a = 2 + 3 * 5; (b = a + 1; print(b)))
+
+|--- SYM TABLE ---|
+a -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+(a = 2 + 3 * 5; (b = a + 1; print(b)))
+
+|--- SYM TABLE ---|
+a -> 0
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+a = 2 + 3 * 5
+(b = a + 1; print(b))
+
+|--- SYM TABLE ---|
+a -> 0
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+(b = a + 1; print(b))
+
+|--- SYM TABLE ---|
+a -> 17
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+b = a + 1
+print(b)
+
+|--- SYM TABLE ---|
+a -> 17
+b -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+print(b)
+
+|--- SYM TABLE ---|
+a -> 17
+b -> 18
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #4 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+a -> 17
+b -> 18
+
+|--- OUT ---|
+18
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+

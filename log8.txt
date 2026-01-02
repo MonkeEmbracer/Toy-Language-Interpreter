@@ -1,0 +1,1605 @@
+*** Program #16 ***
+|--- EXE STACK ---|
+(int v; (v = 4; (while (v > 0) do (print(v); v = v - 1); print(v))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+int v
+(v = 4; (while (v > 0) do (print(v); v = v - 1); print(v)))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+int v
+(v = 4; (while (v > 0) do (print(v); v = v - 1); print(v)))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(v = 4; (while (v > 0) do (print(v); v = v - 1); print(v)))
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(v = 4; (while (v > 0) do (print(v); v = v - 1); print(v)))
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = 4
+(while (v > 0) do (print(v); v = v - 1); print(v))
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = 4
+(while (v > 0) do (print(v); v = v - 1); print(v))
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(while (v > 0) do (print(v); v = v - 1); print(v))
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(while (v > 0) do (print(v); v = v - 1); print(v))
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+print(v)
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+*** Program #16 ***
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+0
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(int v; (v = 4; (while (v > 0) do (print(v); v = v - 1); print(v))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+int v
+(v = 4; (while (v > 0) do (print(v); v = v - 1); print(v)))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(v = 4; (while (v > 0) do (print(v); v = v - 1); print(v)))
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = 4
+(while (v > 0) do (print(v); v = v - 1); print(v))
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(while (v > 0) do (print(v); v = v - 1); print(v))
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+0
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(int v; (v = 4; (while (v > 0) do (print(v); v = v - 1); print(v))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+int v
+(v = 4; (while (v > 0) do (print(v); v = v - 1); print(v)))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(v = 4; (while (v > 0) do (print(v); v = v - 1); print(v)))
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = 4
+(while (v > 0) do (print(v); v = v - 1); print(v))
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(while (v > 0) do (print(v); v = v - 1); print(v))
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 4
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 3
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 2
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+(print(v); v = v - 1)
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+v = v - 1
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 1
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+while (v > 0) do (print(v); v = v - 1)
+print(v)
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+print(v)
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #16 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+v -> 0
+
+|--- OUT ---|
+4
+3
+2
+1
+0
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+

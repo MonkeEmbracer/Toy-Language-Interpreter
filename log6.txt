@@ -1,0 +1,382 @@
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(ref int v; (new(v, 20); (ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5))))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+ref int v
+(new(v, 20); (ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5)))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(new(v, 20); (ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5)))))
+
+|--- SYM TABLE ---|
+v -> (0, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+new(v, 20)
+(ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5))))
+
+|--- SYM TABLE ---|
+v -> (0, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5))))
+
+|--- SYM TABLE ---|
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+ref ref int a
+(new(a, v); (print(rH(v)); print(rH(rH(a)) + 5)))
+
+|--- SYM TABLE ---|
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(new(a, v); (print(rH(v)); print(rH(rH(a)) + 5)))
+
+|--- SYM TABLE ---|
+a -> (0, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+new(a, v)
+(print(rH(v)); print(rH(rH(a)) + 5))
+
+|--- SYM TABLE ---|
+a -> (0, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(print(rH(v)); print(rH(rH(a)) + 5))
+
+|--- SYM TABLE ---|
+a -> (2, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+2 -> (1, int)
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+print(rH(v))
+print(rH(rH(a)) + 5)
+
+|--- SYM TABLE ---|
+a -> (2, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+2 -> (1, int)
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+print(rH(rH(a)) + 5)
+
+|--- SYM TABLE ---|
+a -> (2, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+20
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+2 -> (1, int)
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+a -> (2, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+20
+25
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+2 -> (1, int)
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(ref int v; (new(v, 20); (ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5))))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+ref int v
+(new(v, 20); (ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5)))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(new(v, 20); (ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5)))))
+
+|--- SYM TABLE ---|
+v -> (0, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+new(v, 20)
+(ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5))))
+
+|--- SYM TABLE ---|
+v -> (0, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(ref ref int a; (new(a, v); (print(rH(v)); print(rH(rH(a)) + 5))))
+
+|--- SYM TABLE ---|
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+ref ref int a
+(new(a, v); (print(rH(v)); print(rH(rH(a)) + 5)))
+
+|--- SYM TABLE ---|
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(new(a, v); (print(rH(v)); print(rH(rH(a)) + 5)))
+
+|--- SYM TABLE ---|
+a -> (0, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+new(a, v)
+(print(rH(v)); print(rH(rH(a)) + 5))
+
+|--- SYM TABLE ---|
+a -> (0, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+(print(rH(v)); print(rH(rH(a)) + 5))
+
+|--- SYM TABLE ---|
+a -> (2, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+2 -> (1, int)
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+print(rH(v))
+print(rH(rH(a)) + 5)
+
+|--- SYM TABLE ---|
+a -> (2, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+2 -> (1, int)
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+print(rH(rH(a)) + 5)
+
+|--- SYM TABLE ---|
+a -> (2, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+20
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+2 -> (1, int)
+
+
+///*** PROGRAM #12 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+a -> (2, ref int)
+v -> (1, int)
+
+|--- OUT ---|
+20
+25
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+1 -> 20
+2 -> (1, int)
+
+

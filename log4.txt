@@ -1,0 +1,572 @@
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(string varf; (varf = "test.in"; (openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+string varf
+(varf = "test.in"; (openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(varf = "test.in"; (openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))))))
+
+|--- SYM TABLE ---|
+varf -> ""
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+varf = "test.in"
+(openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))))
+
+|--- SYM TABLE ---|
+varf -> ""
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+openRFile(varf)
+(int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+int varc
+(readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+readFile(varf, varc)
+(print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 15
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+print(varc)
+(readFile(varf, varc); (print(varc); closeRFile(varf)))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 15
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(readFile(varf, varc); (print(varc); closeRFile(varf)))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 15
+
+|--- OUT ---|
+15
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+readFile(varf, varc)
+(print(varc); closeRFile(varf))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 15
+
+|--- OUT ---|
+15
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(print(varc); closeRFile(varf))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 30
+
+|--- OUT ---|
+15
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+print(varc)
+closeRFile(varf)
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 30
+
+|--- OUT ---|
+15
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+closeRFile(varf)
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 30
+
+|--- OUT ---|
+15
+30
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 30
+
+|--- OUT ---|
+15
+30
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(string varf; (varf = "test.in"; (openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+string varf
+(varf = "test.in"; (openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))))))
+
+|--- SYM TABLE ---|
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(varf = "test.in"; (openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))))))
+
+|--- SYM TABLE ---|
+varf -> ""
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+varf = "test.in"
+(openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))))
+
+|--- SYM TABLE ---|
+varf -> ""
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(openRFile(varf); (int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+openRFile(varf)
+(int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(int varc; (readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+int varc
+(readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(readFile(varf, varc); (print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf)))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+readFile(varf, varc)
+(print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 0
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(print(varc); (readFile(varf, varc); (print(varc); closeRFile(varf))))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 15
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+print(varc)
+(readFile(varf, varc); (print(varc); closeRFile(varf)))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 15
+
+|--- OUT ---|
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(readFile(varf, varc); (print(varc); closeRFile(varf)))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 15
+
+|--- OUT ---|
+15
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+readFile(varf, varc)
+(print(varc); closeRFile(varf))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 15
+
+|--- OUT ---|
+15
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+(print(varc); closeRFile(varf))
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 30
+
+|--- OUT ---|
+15
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+print(varc)
+closeRFile(varf)
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 30
+
+|--- OUT ---|
+15
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+closeRFile(varf)
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 30
+
+|--- OUT ---|
+15
+30
+
+|--- FILE TABLE ---|
+"test.in"
+
+|--- HEAP ---|
+
+
+///*** PROGRAM #8 ***///
+|--- EXE STACK ---|
+
+|--- SYM TABLE ---|
+varf -> "test.in"
+varc -> 30
+
+|--- OUT ---|
+15
+30
+
+|--- FILE TABLE ---|
+
+|--- HEAP ---|
+
+
